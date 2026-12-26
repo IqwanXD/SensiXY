@@ -1,6 +1,0 @@
-# Referenced at /storage/emulated/0/DANN_STORE_MLBB/SeaCorner/app/build/bin/injected/AndroidManifest.xml:47
--keep class ru.floating.Floating { <init>(); }
-# Referenced at /storage/emulated/0/DANN_STORE_MLBB/SeaCorner/app/build/bin/injected/AndroidManifest.xml:55
--keep class ru.floating.MainActivity { <init>(); }
-# Referenced at /storage/emulated/0/DANN_STORE_MLBB/SeaCorner/app/build/bin/injected/AndroidManifest.xml:77
--keep class ru.floating.SeaCorner$FloatService { <init>(); }
