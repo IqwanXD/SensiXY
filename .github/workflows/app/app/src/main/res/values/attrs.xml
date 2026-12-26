@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<declare-styleable name="FeatureTile">
+		<attr name="tileIcon" format="reference" />
+		<attr name="tileLabel" format="string" />
+		<attr name="tileMore" format="boolean" />
+		<attr name="tileW" format="dimension" />
+		<attr name="tileH" format="dimension" />
+	</declare-styleable>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon mode, dari quality.png, bentuk tidak diubah -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="648"
+    android:viewportHeight="648">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M409.0,57.0 L298.0,210.0 L537.0,543.0 L425.0,544.0 L380.0,482.0 L355.0,517.0 L407.0,589.0 L646.0,589.0 L596.0,556.0 L347.0,211.0 L347.0,209.0 L425.0,103.0 L537.0,103.0 L538.0,105.0 L438.0,243.0 L439.0,247.0 L462.0,278.0 L597.0,90.0 L647.0,57.0 Z M0.0,57.0 L40.0,82.0 L48.0,89.0 L298.0,437.0 L220.0,544.0 L110.0,544.0 L109.0,542.0 L209.0,404.0 L205.0,396.0 L184.0,369.0 L48.0,559.0 L44.0,563.0 L1.0,590.0 L237.0,590.0 L345.0,440.0 L346.0,436.0 L109.0,103.0 L220.0,102.0 L269.0,163.0 L271.0,162.0 L290.0,129.0 L236.0,57.0 Z" />
+</vector>
