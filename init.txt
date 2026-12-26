@@ -1,0 +1,4 @@
+Nama proyek: repo
+Nama aplikasi: repo
+Nama paket: -
+Versi: - (-)
